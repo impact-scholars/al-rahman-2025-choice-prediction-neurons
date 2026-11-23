@@ -1,0 +1,79 @@
+version: 1
+
+# Converted from Zenodo record 15126428 (https://zenodo.org/records/15126428).
+project:
+  id: isp-al-rahman-2025-choice-prediction-neurons
+  title: "Dissecting Neural Contributions to Decision-Making: The Contribution of Brain Regions and Neuron Subtypes in Choice Prediction"
+  doi: 10.5281/zenodo.15126428
+  date: 2025-04-14
+  authors:
+  - name:
+      given: "Abu Mohammed Zahed"
+      family: "Al Rahman"
+    orcid: 0009-0000-7008-7322
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Arthur Ribeiro"
+      family: "Rodrigues"
+    orcid: 0009-0000-2502-8059
+    affiliations:
+    - "FUMG Federal University of Minas Gerais, Belo Horizonte, Brazil"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Maria Camilla"
+      family: "Vergara"
+    orcid: 0009-0009-8026-8296
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Elena"
+      family: "Torchinskaya"
+    orcid: 0009-0002-8852-7773
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Yasaman"
+      family: "Moazen Safaei"
+    orcid: 0009-0009-4060-2130
+    affiliations:
+    - "Faculty of Biological Sciences, Tarbiat Modares University, Tehran, Iran"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Nikolai"
+      family: "Safronov"
+    orcid: 0000-0002-4139-0151
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Mayank"
+      family: "Mehta"
+    orcid: 0000-0003-2005-2468
+    affiliations:
+    - "UCLA University of California, Los Angeles, USA"
+    # roles: from the CRediT sheet
+  keywords:
+  - "Decision-making"
+  - "Choise Prediction"
+  - "Information Flow"
+  - "Logistic Regression"
+  - "Latency Analysis"
+  github: https://github.com/impact-scholars/al-rahman-2025-choice-prediction-neurons
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/1LBTEgpxjNc?feature=shared
+  - file: "ISP2025-Choise-Prediction-code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/1LBTEgpxjNc?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024

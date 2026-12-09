@@ -7,6 +7,10 @@ acknowledgements: |
   We want to say thank you to Neuromatch Academy 2024 where the work on this project started, and we gained a unique opportunity to learn computational neurobiology methods, to our part-time group member Emad Raoufi and his insights into the nature of attention for decision-making, and our project TA Elahe Barat Vakili at NMA, with whom this project was started. We would like to thank Mayank Mehta for his guidance, constructive feedback, and support throughout this project.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15126428>.
+:::
+
 +++ {"part": "summary"}
 
 ![The Gabor patch, a visual stimulus with different levels of contrast; the brain and Neuropixels recordings; Cori and her friends, who choose the higher-contrast stimulus for a little reward; and us, the tiny rodents. "Does contrast only affect your visual cortex?" "Not at all! That's the exciting part of our research. It may affect information flow."](ISP2025-SummaryGeneralPublic.png)

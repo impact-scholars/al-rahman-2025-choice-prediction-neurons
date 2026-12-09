@@ -3,13 +3,15 @@ title: "Dissecting Neural Contributions to Decision-Making: The Contribution of 
 short_title: Brain Regions and Neuron Subtypes in Choice Prediction
 abstract: |
   The prediction of an animal's choice from neural activity is crucial for understanding decision‐making and developing brain–computer interfaces. We here applied the {cite:t}`steinmetz2019` Neuropixels dataset of mice trained on a two‐alternative visual discrimination on a steering‐wheel task. We focused on five regions - spanning hippocampal, cingulate, and motor areas: dentate gyrus (DG), CA3, anterior cingulate area (ACA), primary motor cortex (MOp) and secondary motor cortex (MOs). We first trained time‐resolved, cross‐validated logistic‐regression classifiers within sliding 300 ms windows (50 ms steps) to decode both the direction (left vs. right) and correctness of each choice from population spiking. Accuracy for choice decoding rose systematically from the hippocampal subfields (median ≈ 0.55–0.58) to ACA (≈ 0.70) to motor areas (MOs/MOp ≈ 0.80–0.88), whereas trial outcome decoding was uniformly high (≈ 0.75–0.85) across regions. Onset‐latency analysis revealed that ACA and DG were the only ones with discrete, post‐stimulus choice accuracy increases above pre‐stimulus baseline + 2 × SEM (occurring at 245 ms for ACA and 295 ms for DG). Cross‐temporal generalization revealed that the hippocampus contained fleeting choice representations, whereas the motor cortex exhibited extended, time-invariant coding, as would be expected from downstream motor‐planning signals. Finally, contrasting high‐ versus low‐contrast trials as a proxy for task difficulty, we found that stimulus strength modulates the timing and reliability of choice signals. Specifically, higher contrast stimuli accelerates and stabilizes decision‐related activity along this ACA$\rightarrow$motor axis. Together, these results describe a hierarchical, contrast‐sensitive flow of choice information from medial temporal through prefrontal to motor circuits during perceptual decisions.
-summary: |
-  Let me first introduce the main players of the research: the Gabor Patch! A simple visual stimulus with different levels of contrast. The Brain and Neuropixel recording data. Cori and it's friends that try hard to choose the higher contrast stimulus for a little reward. And Us! The Tiny Rodents.
-
-  And here is the final outcome: "Does contrast only affect your visual cortex?" "Not at all! That's the exciting part of our research. It may affect information flow."
 acknowledgements: |
   We want to say thank you to Neuromatch Academy 2024 where the work on this project started, and we gained a unique opportunity to learn computational neurobiology methods, to our part-time group member Emad Raoufi and his insights into the nature of attention for decision-making, and our project TA Elahe Barat Vakili at NMA, with whom this project was started. We would like to thank Mayank Mehta for his guidance, constructive feedback, and support throughout this project.
 ---
+
++++ {"part": "summary"}
+
+![The Gabor patch, a visual stimulus with different levels of contrast; the brain and Neuropixels recordings; Cori and her friends, who choose the higher-contrast stimulus for a little reward; and us, the tiny rodents. "Does contrast only affect your visual cortex?" "Not at all! That's the exciting part of our research. It may affect information flow."](ISP2025-SummaryGeneralPublic.png)
+
++++
 
 # Introduction
 
